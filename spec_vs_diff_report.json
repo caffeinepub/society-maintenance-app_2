@@ -1,0 +1,16 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-26T02:33:32.734Z",
+  "summary": "The diff implements REQ-16 comprehensively. A new ReceiptModal component is added with all required receipt fields, a Print button, and print-specific CSS. The Maintenance page is updated to show a printer icon button only on paid records. Print CSS in index.css hides all non-receipt UI during printing. All acceptance criteria appear to be met.",
+  "missing_requirements": [],
+  "hallucinated_features": [],
+  "confidence": 0.93,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/ReceiptModal.tsx",
+    "frontend/src/index.css",
+    "frontend/src/pages/Maintenance.tsx",
+    "project_state.json"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "build_request",
+  "title": "Add receipt generator for paid maintenance records",
+  "projectName": "Society Maintenance App",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-16",
+      "text": "Add a 'View Receipt' / 'Print Receipt' action button on each paid maintenance record row in the Maintenance page table. Clicking it opens a printable receipt modal/dialog that displays: society name header, receipt number (derived from record ID), unit number, member name, month/year of maintenance, amount paid, payment method (Cash/UPI/Other), UPI transaction reference (if applicable), payment date, and a 'Paid' stamp/badge. The modal must include a 'Print' button that triggers the browser print dialog scoped to the receipt content only (using a print-specific CSS class to hide all other UI).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "Add receipt generator for paid maintenance"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A 'Receipt' or printer icon button is visible only on rows where the maintenance record status is 'paid'.",
+        "Clicking the button opens a modal displaying all receipt fields: society name, receipt number, unit number, member name, month/year, amount, payment method, UPI reference (if UPI), payment date, and a Paid badge.",
+        "The receipt modal has a 'Print' button that opens the browser print dialog.",
+        "When printing, only the receipt content is shown — sidebar, navigation, and other UI elements are hidden via print CSS.",
+        "The receipt layout is clean and professional, suitable for sharing or filing."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or frontend/src/components/ui.",
+    "Receipt generation must be purely frontend — no new backend endpoints required.",
+    "Receipt must only be accessible for records with status 'paid'."
+  ],
+  "nonGoals": [
+    "PDF export or download functionality (print-to-PDF via browser is sufficient).",
+    "Sending receipts via WhatsApp or email.",
+    "Generating receipts for non-maintenance payment records.",
+    "Any backend schema changes."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-a-view-receipt-print-receipt-action-button-on-each-paid-maintenance-record-row-in-the-maintenance-page-table-clicking-it-opens-a-printable-receipt-modal-dialog-that-displays-society-name-header-receipt-number-derived-from-record-id-unit-number-member-name-month-year-of-maintenance-amount-paid-payment-method-cash-upi-other-upi-transaction-reference-if-applicable-payment-date-and-a-paid-stamp-badge-the-modal-must-include-a-print-button-that-triggers-the-browser-print-dialog-scoped-to-the-receipt-content-only-using-a-print-specific-css-class-to-hide-all-other-ui",
+      "featureTitle": "Add a 'View Receipt' / 'Print Receipt' action button on each paid maintenance record row in the Maintenance page table. Clicking it opens a printable receipt modal/dialog that displays: society name header, receipt number (derived from record ID), unit number, member name, month/year of maintenance, amount paid, payment method (Cash/UPI/Other), UPI transaction reference (if applicable), payment date, and a 'Paid' stamp/badge. The modal must include a 'Print' button that triggers the browser print dialog scoped to the receipt content only (using a print-specific CSS class to hide all other UI).",
+      "files": [
+        "frontend/src/components/ReceiptModal.tsx",
+        "frontend/src/index.css",
+        "frontend/src/pages/Maintenance.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add receipt generator for paid maintenance records",
+  "requirements": [
+    {
+      "id": "REQ-16",
+      "summary": "Add 'View Receipt' / 'Print Receipt' action button on each paid maintenance record row that opens a printable receipt modal displaying all payment details with a print button that triggers browser print dialog scoped to receipt content only",
+      "acceptanceCriteria": [
+        "A 'Receipt' or printer icon button is visible only on rows where the maintenance record status is 'paid'.",
+        "Clicking the button opens a modal displaying all receipt fields: society name, receipt number, unit number, member name, month/year, amount, payment method, UPI reference (if UPI), payment date, and a Paid badge.",
+        "The receipt modal has a 'Print' button that opens the browser print dialog.",
+        "When printing, only the receipt content is shown — sidebar, navigation, and other UI elements are hidden via print CSS.",
+        "The receipt layout is clean and professional, suitable for sharing or filing."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ReceiptModal.tsx",
+          "operation": "create",
+          "description": "Create a modal component that displays a printable receipt for a paid maintenance record. Include fields for society name (hardcoded as 'Society Maintenance App'), receipt number (derived from record.id), unit number, member name, month/year of maintenance, amount paid, payment method (Cash/UPI/Other), UPI transaction reference (conditionally shown if payment method is UPI), payment date (formatted using formatDate from utils), and a 'Paid' badge. Include a 'Print' button that calls window.print() to trigger the browser print dialog. Add a 'Close' button to dismiss the modal. Apply a print-specific CSS class 'print:block' to the receipt content and ensure other UI is hidden with 'print:hidden' classes."
+        },
+        {
+          "path": "frontend/src/pages/Maintenance.tsx",
+          "operation": "modify",
+          "description": "Add a 'View Receipt' button (printer icon) to each row in the maintenance records table that is conditionally rendered only when record.status === 'paid'. Clicking this button opens the ReceiptModal component and passes the selected maintenance record as a prop. Import and wire the ReceiptModal component, managing its open/close state with useState. Position the receipt button alongside existing action buttons (mark as paid, delete)."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add print-specific CSS media query rules to hide all non-receipt UI elements during printing. Target elements with class 'print:hidden' to set display: none. Ensure receipt content with class 'print:block' is displayed prominently. Add print-friendly styles for the receipt layout (white background, black text, appropriate margins, professional typography). Include @media print {} block with rules to hide sidebar, navigation, modals overlay background, buttons except receipt content, and ensure receipt fits on a single page."
+        }
+      ]
+    }
+  ]
+}

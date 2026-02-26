@@ -1,0 +1,45 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-26T02:33:32.737Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-16",
+        "summary": "Add a 'View Receipt' / 'Print Receipt' action button on each paid maintenance record row in the Maintenance page table. Clicking it opens a printable receipt modal/dialog that displays: society name header, receipt number (derived from record ID), unit number, member name, month/year of maintenance, amount paid, payment method (Cash/UPI/Other), UPI transaction reference (if applicable), payment date, and a 'Paid' stamp/badge. The modal must include a 'Print' button that triggers the browser print dialog scoped to the receipt content only (using a print-specific CSS class to hide all other UI).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ReceiptModal.tsx",
+          "frontend/src/pages/Maintenance.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ReceiptModal.tsx",
+          "frontend/src/pages/Maintenance.tsx",
+          "frontend/src/index.css"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/ReceiptModal.tsx",
+    "frontend/src/index.css",
+    "frontend/src/pages/Maintenance.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

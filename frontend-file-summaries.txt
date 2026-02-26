@@ -1,0 +1,21 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH color palette, sidebar dark theme, Inter + Plus Jakarta Sans fonts, and added @media print rules to hide all non-receipt UI and display only the print-receipt-wrapper with clean black-on-white styling.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom font families (Inter, Plus Jakarta Sans), card shadow tokens, extra border-radius values, and fade-in animation.",
+  "frontend/src/hooks/useQueries.ts": "All React Query hooks for backend operations — members (CRUD), complaints (CRUD + status update), notices (add/remove/list), payments (add/mark paid/remove), and maintenance (CRUD + filter by month/year/unit/status + mark paid).",
+  "frontend/src/lib/utils.ts": "Utility functions including cn() for class merging, generateId() for unique IDs, and formatDate/formatDateTime for bigint timestamp formatting.",
+  "frontend/src/components/Layout.tsx": "App shell with a dark left sidebar containing logo, navigation links to all six sections (including the new Maintenance link with Wrench icon) with active state highlighting, and a footer with attribution.",
+  "frontend/src/components/StatCard.tsx": "Reusable stat card component displaying an icon, title, numeric value, and optional description with configurable accent colors.",
+  "frontend/src/components/MemberForm.tsx": "Controlled form for adding/editing members with name, unit number, contact info, and active status toggle fields plus validation.",
+  "frontend/src/components/ComplaintForm.tsx": "Controlled form for submitting complaints with title, unit number, and description fields plus validation.",
+  "frontend/src/components/NoticeForm.tsx": "Controlled form for posting notices with title and body textarea fields plus validation.",
+  "frontend/src/components/PaymentForm.tsx": "Controlled form for adding payment records with unit number and amount fields, converting amount to bigint on submit.",
+  "frontend/src/pages/Dashboard.tsx": "Landing page showing four stat cards (members, open complaints, notices, pending payments) and recent notices/complaints panels with live backend data. Removed the non-existent `PaymentStatus` import and replaced with direct string literal `'pending'` comparison.",
+  "frontend/src/pages/Members.tsx": "Members management page with a sortable table, add/edit dialogs, status toggle, and delete confirmation using backend CRUD operations.",
+  "frontend/src/pages/Complaints.tsx": "Complaints page with a table showing all complaints sorted by date, inline status dropdown updates, new complaint dialog, and delete confirmation.",
+  "frontend/src/pages/Notices.tsx": "Notices page displaying announcements in expandable cards sorted newest-first, with post notice dialog and delete confirmation.",
+  "frontend/src/pages/Payments.tsx": "Payments tracking page with summary cards for collected/pending totals, a table with mark-as-paid and delete actions, and an add payment dialog. Removed the non-existent `PaymentStatus` import and replaced all enum references with direct string literals `'paid'` and `'pending'`.",
+  "frontend/src/App.tsx": "Main app component setting up TanStack Router with six routes (dashboard, members, complaints, notices, payments, maintenance) all wrapped in the Layout component with a Toaster.",
+  "frontend/src/components/MaintenanceForm.tsx": "Controlled form for adding a new maintenance record with fields for unit number, member name, month/year selectors, amount due, payment method (Cash/UPI/Other), and a conditional UPI transaction reference field shown only when UPI is selected.",
+  "frontend/src/pages/Maintenance.tsx": "Full maintenance tracking page with Records and Member-wise tabs; includes a \"Receipt\" button on paid records that opens ReceiptModal, and fixes the prop name from `prefillUnit` to `prefillUnitNumber` to match the MaintenanceForm component's interface.",
+  "frontend/src/components/ReceiptModal.tsx": "New modal component that displays a professional printable receipt for a paid maintenance record, showing society name, receipt number, unit, member name, period, amounts, payment method, UPI reference, and payment date, with a Print button that triggers window.print() and a separate print-only receipt layout."
+}

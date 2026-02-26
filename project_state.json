@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Society maintenance app — helps manage tasks, records, and operations for a residential society or community.",
+  "architectural_notes": [],
+  "known_issues": [
+    "Bug reported: unable to add members"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-build-a-frontend-dashboard-that-shows-a-summary-overview-total-members-open-complaints-count-recent-notices-and-pending-payments-count-use-cards-or-stat-widgets-for-each-metric",
+      "title": "Build a frontend dashboard that shows a summary overview: total members, open complaints count, recent notices, and pending payments count. Use cards or stat widgets for each metric.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-members-management-page-where-admins-can-view-the-list-of-members-add-new-members-edit-existing-ones-and-mark-members-as-active-or-inactive",
+      "title": "Build a Members management page where admins can view the list of members, add new members, edit existing ones, and mark members as active or inactive.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-complaints-management-page-where-users-can-submit-a-new-complaint-and-view-the-list-of-all-complaints-with-their-current-status-admins-can-update-the-status-of-any-complaint",
+      "title": "Build a Complaints management page where users can submit a new complaint and view the list of all complaints with their current status. Admins can update the status of any complaint.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-notices-page-where-society-notices-can-be-posted-and-viewed-show-the-most-recent-notices-in-a-list-with-title-body-preview-and-date",
+      "title": "Build a Notices page where society notices can be posted and viewed. Show the most recent notices in a list with title, body preview, and date.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-payments-tracking-page-showing-all-payment-records-allow-adding-a-new-payment-record-and-toggling-its-status-between-paid-and-pending",
+      "title": "Build a Payments tracking page showing all payment records. Allow adding a new payment record and toggling its status between paid and pending.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-clean-professional-visual-theme-suited-for-a-residential-society-management-tool-use-a-warm-neutral-palette-e-g-slate-warm-gray-and-amber-accents-with-clear-typography-card-based-layouts-and-a-left-sidebar-navigation-linking-to-dashboard-members-complaints-notices-and-payments",
+      "title": "Apply a clean, professional visual theme suited for a residential society management tool. Use a warm neutral palette (e.g., slate, warm gray, and amber accents) with clear typography, card-based layouts, and a left sidebar navigation linking to Dashboard, Members, Complaints, Notices, and Payments.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-maintenance-page-in-the-frontend-accessible-from-the-left-sidebar-navigation-the-page-should-display-all-monthly-maintenance-charge-records-in-a-table-showing-unit-number-member-name-month-year-amount-payment-method-upi-reference-and-status-paid-pending-allow-adding-a-new-maintenance-record-via-a-form-dialog",
+      "title": "Add a Maintenance page in the frontend accessible from the left sidebar navigation. The page should display all monthly maintenance charge records in a table showing unit number, member name, month/year, amount, payment method, UPI reference, and status (paid/pending). Allow adding a new maintenance record via a form dialog.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-date-wise-month-year-filtering-and-grouping-to-the-maintenance-page-provide-a-month-year-picker-that-filters-the-displayed-records-to-show-only-entries-for-the-selected-period-show-a-summary-total-collected-total-pending-for-the-filtered-period",
+      "title": "Add date-wise (month/year) filtering and grouping to the Maintenance page. Provide a month/year picker that filters the displayed records to show only entries for the selected period. Show a summary (total collected, total pending) for the filtered period.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-upi-payment-option-in-the-maintenance-record-form-when-upi-is-selected-as-the-payment-method-an-optional-field-for-the-upi-transaction-reference-id-becomes-visible-the-payment-method-cash-upi-other-and-upi-reference-should-be-saved-with-the-record-and-displayed-in-the-maintenance-table",
+      "title": "Add a UPI payment option in the maintenance record form. When UPI is selected as the payment method, an optional field for the UPI transaction reference/ID becomes visible. The payment method (Cash / UPI / Other) and UPI reference should be saved with the record and displayed in the maintenance table.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-member-wise-collection-view-on-the-maintenance-page-this-view-shows-each-registered-member-unit-number-and-name-with-their-payment-status-for-the-currently-selected-month-whether-they-have-paid-or-have-a-pending-balance-include-a-summary-count-of-paid-vs-pending-members-for-the-selected-month",
+      "title": "Add a member-wise collection view on the Maintenance page. This view shows each registered member (unit number and name) with their payment status for the currently selected month: whether they have paid or have a pending balance. Include a summary count of paid vs. pending members for the selected month.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-view-receipt-print-receipt-action-button-on-each-paid-maintenance-record-row-in-the-maintenance-page-table-clicking-it-opens-a-printable-receipt-modal-dialog-that-displays-society-name-header-receipt-number-derived-from-record-id-unit-number-member-name-month-year-of-maintenance-amount-paid-payment-method-cash-upi-other-upi-transaction-reference-if-applicable-payment-date-and-a-paid-stamp-badge-the-modal-must-include-a-print-button-that-triggers-the-browser-print-dialog-scoped-to-the-receipt-content-only-using-a-print-specific-css-class-to-hide-all-other-ui",
+      "title": "Add a 'View Receipt' / 'Print Receipt' action button on each paid maintenance record row in the Maintenance page table. Clicking it opens a printable receipt modal/dialog that displays: society name header, receipt number (derived from record ID), unit number, member name, month/year of maintenance, amount paid, payment method (Cash/UPI/Other), UPI transaction reference (if applicable), payment date, and a 'Paid' stamp/badge. The modal must include a 'Print' button that triggers the browser print dialog scoped to the receipt content only (using a print-specific CSS class to hide all other UI).",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Society maintenance management app with core features (members, complaints, notices, payments)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Create a backend data model and API for managing society members, including fields for name, unit/flat number, contact info, and membership status (active/inactive). Support CRUD operations.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Create a backend data model and API for managing maintenance complaints/requests. Each complaint should include a title, description, unit number, status (open/in-progress/resolved), and timestamp.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Create a backend data model and API for society notices/announcements. Each notice has a title, body text, and posted date. Support adding and listing notices.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Create a backend data model and API for tracking maintenance payment records per unit. Each record includes unit number, amount, payment date, and status (paid/pending).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add a Maintenance section/option for tracking monthly maintenance charges",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add date-wise filtering/grouping option in payment collection for monthly maintenance",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add UPI payment option integration for collecting maintenance payments",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add member-wise payment collection view showing each member's payment status and history",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Add a dedicated Maintenance section to the backend that stores monthly maintenance charge records per unit, including fields for unit number, member name, month/year, amount due, amount paid, payment date, payment method (cash/UPI/other), UPI transaction reference (optional), and status (paid/pending). Support CRUD operations and querying by month, member, and status.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Fix bug preventing members from being added",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Add member login authentication",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Add admin login authentication",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Add ability to create/manage admin accounts",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Add payment receipt generation for paid maintenance records",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Add maintenance collection bill generation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Add online bill receipt generation feature",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Add WhatsApp notification integration for payment/maintenance alerts",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Society Maintenance App",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
